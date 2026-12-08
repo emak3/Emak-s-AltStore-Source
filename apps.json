@@ -11,6 +11,7 @@
   "apps": [
     {
       "name": "YTKACE",
+      "iconURL": "https://github.com/itzzace.png",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "itzzace0",
       "subtitle": "YouTube with YTKACE enhancements",
@@ -44,6 +45,7 @@
     },
     {
       "name": "NeoFreeBird",
+      "iconURL": "https://github.com/NeoFreeBird.png",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
       "subtitle": "Modified Twitter/X app with NeoFreeBird features",
@@ -101,6 +103,7 @@
     },
     {
       "name": "Regitela",
+      "iconURL": "https://github.com/ichitaso.png",
       "bundleIdentifier": "com.ichitaso.regitela",
       "developerName": "ichitaso",
       "subtitle": "iOS file explorer and tweak toolbox",
