@@ -1,0 +1,9 @@
+{
+  "name": "My iOS Apps",
+  "subtitle": "Automatically updated from official GitHub releases",
+  "description": "Run the GitHub Actions workflow once to populate this source.",
+  "tintColor": "#D86BAA",
+  "featuredApps": [],
+  "apps": [],
+  "news": []
+}

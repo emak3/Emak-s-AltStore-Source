@@ -1,0 +1,1 @@
+This template's automation/configuration files are provided for personal source generation. YTKACE, NeoFreeBird, Regitela, RyukGram, Instagram, Twitter/X and their assets remain the property of their respective developers/rights holders. This workflow links to upstream release assets and does not repackage or mirror them.

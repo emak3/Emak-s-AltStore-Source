@@ -1,0 +1,51 @@
+{
+  "source": {
+    "name": "My iOS Apps",
+    "subtitle": "Automatically updated from official GitHub releases",
+    "description": "Personal AltStore Classic source. App downloads link to upstream project releases; this source does not modify or re-sign upstream apps.",
+    "tintColor": "#D86BAA"
+  },
+  "apps": [
+    {
+      "id": "ytkace",
+      "repo": "itzzace/YTKACE",
+      "name": "YTKACE",
+      "developerName": "itzzace0",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "assetPattern": "(?i)^YTKACE_.*_YouTube_(?!iOS16_).*\\.ipa$",
+      "minOSVersion": "17.0",
+      "subtitle": "YouTube with YTKACE enhancements",
+      "description": "Official YTKACE build. Downloaded directly from the upstream GitHub release."
+    },
+    {
+      "id": "neofreebird",
+      "repo": "NeoFreeBird/app",
+      "name": "NeoFreeBird",
+      "developerName": "NeoFreeBird",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "assetPattern": "(?i).*sideloaded.*\\.ipa$",
+      "minOSVersion": "15.0",
+      "subtitle": "Modified Twitter/X app with NeoFreeBird features",
+      "description": "Sideloadable IPA from the official NeoFreeBird GitHub release."
+    },
+    {
+      "id": "regitela",
+      "repo": "ichitaso/Regitela",
+      "name": "Regitela",
+      "developerName": "ichitaso",
+      "bundleIdentifier": null,
+      "assetPattern": "(?i)^Regitela_.*\\.ipa$",
+      "minOSVersion": "17.0",
+      "subtitle": "iOS file explorer and tweak toolbox",
+      "description": "Official Regitela IPA. Some features depend on the iOS version and required App Group entitlement."
+    }
+  ],
+  "externalSources": [
+    {
+      "name": "RyukGram",
+      "repo": "faroukbmiled/RyukGram",
+      "reason": "RyukGram releases are tweak payloads (DEB/DYLIB/TrollFools bundle), not a standalone Instagram IPA. The developer requires the user's own Instagram IPA to build a sideloadable IPA. It therefore cannot be listed as a normal installable app in this combined AltStore source.",
+      "readme": "https://github.com/faroukbmiled/RyukGram"
+    }
+  ]
+}
