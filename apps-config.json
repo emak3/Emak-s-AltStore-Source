@@ -23,7 +23,7 @@
       "name": "NeoFreeBird",
       "developerName": "NeoFreeBird",
       "bundleIdentifier": "com.atebits.Tweetie2",
-      "assetPattern": "(?i).*sideloaded.*\\.ipa$",
+      "assetPattern": "(?i)^NeoFreeBird-sideloaded-Twitter_.*\\.ipa$",
       "minOSVersion": "15.0",
       "subtitle": "Modified Twitter/X app with NeoFreeBird features",
       "description": "Sideloadable IPA from the official NeoFreeBird GitHub release."
