@@ -136,6 +136,7 @@ def build_app(entry):
             changelog = changelog[:3497] + "..."
         return {
             "name": entry["name"],
+            "iconURL": entry.get("iconURL") or f"https://github.com/{repo.split('/')[0]}.png",
             "bundleIdentifier": bundle_id,
             "developerName": entry["developerName"],
             "subtitle": entry["subtitle"],
